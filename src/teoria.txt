@@ -1,0 +1,40 @@
+Angular != AngularJS
+Angular es un framework para crear SPA
+Open source Google
+Separa el front del back
+Utiliza MVC
+Esta basado a TypeScript
+Esta basado en componentes
+
+X. Y. Z.
+
+x breaking  changes
+y cambios menores
+z arreglo de bugs 
+
+Extensiones (Angular Snippets)
+6 meses version nueva
+Biblioteca RxJS
+IONIC y NativeScript (aplicaciones moviles hibridas)
+
+Boostrap 4.5 
+CDN y NPM
+
+Databinding
+{{expression}}  =   INTERPOLACION
+[property] = "expression"
+{event} = "statement"
+[(ngmodel)] = "property"
+
+expresion = variables,
+operaciones aritmeticas, 
+funciones de angular, 
+funciones propias
+
+INTERPOLACION
+PROPERTY BINDING
+DIRECTIVAS
+COMPONENTES     ATRIBUTOS       ESTRUCTURALES
+                ngClass         *ngIf
+                ngStyle         *ngFor
+                                *ngSwitch
